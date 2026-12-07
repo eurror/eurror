@@ -21,10 +21,10 @@
       <img alt="config" src="https://github-stats-extended.vercel.app/api/pin/?username=eurror&repo=config&hide_border=true&border_radius=10&card_width=400&theme=light_github_repocard">
     </picture>
   </a>
-  <a href="https://github.com/eurror/ruhesh">
+  <a href="https://github.com/eurror/spotify">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=eurror&repo=ruhesh&hide_border=true&border_radius=10&card_width=400&theme=dark_github_repocard">
-      <img alt="ruhesh" src="https://github-stats-extended.vercel.app/api/pin/?username=eurror&repo=ruhesh&hide_border=true&border_radius=10&card_width=400&theme=light_github_repocard">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=eurror&repo=spotify&hide_border=true&border_radius=10&card_width=400&theme=dark_github_repocard">
+      <img alt="spotify" src="https://github-stats-extended.vercel.app/api/pin/?username=eurror&repo=spotify&hide_border=true&border_radius=10&card_width=400&theme=light_github_repocard">
     </picture>
   </a>
 </p>
